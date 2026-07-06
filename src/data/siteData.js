@@ -47,7 +47,7 @@ export const food = {
       "Payasam, Chakkara Pongali, Gulab Jamun",
       "Bobbatlu, Boorelu", "Laddu, Putharekulu",
       "Kaju Katli, Double Ka meeta, Gajar ka Halwa",
-      "Choco lava cake, Brownies, Sizzlers",
+      "Choco lava cake, gooey brownie with icecream , pecan pie",
     ],
   },
 };
